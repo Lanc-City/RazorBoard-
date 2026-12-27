@@ -1,0 +1,8 @@
+{
+  "name": "Razor Keyboard",
+  "description": "High-performance custom soft keyboard IME with Material You dynamic styling, spacebar cursor trackpad, and KLIPY GIF search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

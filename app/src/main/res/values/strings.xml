@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Razor Keyboard</string>
+    <string name="subtype_en_us">English (US)</string>
+
+    <!-- Setup Guide -->
+    <string name="setup_title">Razor Keyboard Setup</string>
+    <string name="setup_subtitle">Fast, responsive &amp; customizable soft keyboard</string>
+    <string name="step_1_title">1. Enable Razor Keyboard</string>
+    <string name="step_1_desc">Enable Razor Keyboard in your Android system input settings.</string>
+    <string name="step_1_button">Open System Keyboard Settings</string>
+    <string name="step_2_title">2. Select Active Keyboard</string>
+    <string name="step_2_desc">Switch your current active input method to Razor Keyboard.</string>
+    <string name="step_2_button">Switch Input Method</string>
+    <string name="step_3_title">3. Test &amp; Customize</string>
+    <string name="step_3_desc">Try typing below to experience spacebar trackpad, number row, and haptics.</string>
+    <string name="test_input_hint">Tap here to test typing with Razor Keyboard...</string>
+
+    <!-- Settings Titles -->
+    <string name="settings_title">Keyboard Preferences</string>
+    <string name="pref_number_row_title">Number Row</string>
+    <string name="pref_number_row_desc">Always show dedicated number row on top</string>
+    <string name="pref_haptics_title">Haptic Feedback</string>
+    <string name="pref_haptics_desc">Vibrate on keypress</string>
+    <string name="pref_sound_title">Sound Effects</string>
+    <string name="pref_sound_desc">Play audio clicks on keypress</string>
+    <string name="pref_clipboard_title">Clipboard History</string>
+    <string name="pref_clipboard_desc">Track and suggest recently copied snippets</string>
+    <string name="pref_predictions_title">Word Predictions</string>
+    <string name="pref_predictions_desc">Suggest candidate words above the keyboard</string>
+    <string name="pref_auto_cap_title">Auto-Capitalization</string>
+    <string name="pref_auto_cap_desc">Capitalize the first letter of sentences</string>
+    <string name="pref_media_panel_title">Emoji &amp; GIF Panel</string>
+    <string name="pref_media_panel_desc">Enable Emoji drawer and KLIPY GIF search</string>
+    <string name="pref_height_title">Keyboard Height Scale</string>
+    <string name="pref_one_handed_title">One-Handed Mode</string>
+
+    <!-- Privacy & Legal -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_desc">Review how Razor Keyboard handles data and privacy</string>
+    <string name="privacy_policy_url">https://yourdomain.com/privacy-policy</string>
+    <string name="privacy_policy_error">No web browser found to open Privacy Policy</string>
+</resources>
